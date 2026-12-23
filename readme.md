@@ -6,6 +6,11 @@
 |---|--------|
 | 1 | [Открыть](https://github.com/kseniyastegantseva/PCPL_RK1) |
 
+### ДЗ
+
+| № | Ссылка |
+|---|--------|
+| 1 | [Открыть](https://github.com/kseniyastegantseva/ai-traffic-lights.git) |
 
 </table>
 
