@@ -20,6 +20,8 @@
 | 1 | [Открыть](https://github.com/kseniyastegantseva/PIK_Lab1.git) |
 | 2 | [Открыть](https://github.com/kseniyastegantseva/PIK_Lab2.git) |
 | 3 | [Открыть](https://github.com/kseniyastegantseva/PIK_Lab3.git) |
+| 4 | [Открыть](https://github.com/kseniyastegantseva/PIK_Lab4.git) |
+
 
 </table>
 
