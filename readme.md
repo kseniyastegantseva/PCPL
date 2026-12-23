@@ -5,6 +5,7 @@
 | № | Ссылка |
 |---|--------|
 | 1 | [Открыть](https://github.com/kseniyastegantseva/PCPL_RK1) |
+| 2 | [Открыть](https://github.com/kseniyastegantseva/PCPL_RK2) |
 
 ### ДЗ
 
